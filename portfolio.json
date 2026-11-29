@@ -83,30 +83,30 @@
       "account": "general",
       "type": "stock",
       "current": 312.34,
-      "krw_price": 415380,
-      "krw_price_gross": 416630,
-      "ma20_krw": 432691
+      "krw_price": 415100,
+      "krw_price_gross": 416349,
+      "ma20_krw": 432399
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
       "current": 172.17,
-      "krw_price": 228969,
-      "krw_price_gross": 229658,
-      "ma20_krw": 219566
+      "krw_price": 228814,
+      "krw_price_gross": 229503,
+      "ma20_krw": 219418
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
       "current": 150.49,
-      "krw_price": 200136,
-      "krw_price_gross": 200739,
-      "ma20_krw": 225177
+      "krw_price": 200001,
+      "krw_price_gross": 200603,
+      "ma20_krw": 225025
     }
   },
-  "valuation_date": "2026-11-28T03:50",
+  "valuation_date": "2026-11-29T18:57",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1333.9,
+  "fx": 1333.0,
   "asset_history": [
     {
       "date": "2026-07-16",
@@ -1070,13 +1070,20 @@
       "deposit": 0,
       "eval": 0,
       "holdings_backup": []
+    },
+    {
+      "date": "2026-11-29",
+      "total": 0,
+      "deposit": 0,
+      "eval": 0,
+      "holdings_backup": []
     }
   ],
   "goal_pace": {
     "status": "unknown",
     "projected_date": null,
     "months_diff": null,
-    "required_monthly_remaining": 6211180,
+    "required_monthly_remaining": 6224066,
     "daily_rate": null
   },
   "daily_comment_history": [
@@ -1683,7 +1690,7 @@
   ],
   "rebalance_suggestions": [],
   "weekly_review": {
-    "date": "2026-11-22",
+    "date": "2026-11-29",
     "text": null
   },
   "weekly_review_history": [
