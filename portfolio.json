@@ -64,49 +64,49 @@
       "name": "KODEX 미국휴머노이드로봇",
       "account": "ISA",
       "type": "etf",
-      "current": 12835.0,
-      "krw_price": 12835,
-      "krw_price_gross": 12835,
-      "ma20_krw": 12996
+      "current": 12945.0,
+      "krw_price": 12945,
+      "krw_price_gross": 12945,
+      "ma20_krw": 12959
     },
     "0023A0.KS": {
       "name": "SOL 미국양자컴퓨팅TOP10",
       "account": "ISA",
       "type": "etf",
-      "current": 15695.0,
-      "krw_price": 15695,
-      "krw_price_gross": 15695,
-      "ma20_krw": 16166
+      "current": 16355.0,
+      "krw_price": 16355,
+      "krw_price_gross": 16355,
+      "ma20_krw": 16139
     },
     "AVGO": {
       "name": "Broadcom",
       "account": "general",
       "type": "stock",
-      "current": 312.34,
-      "krw_price": 413699,
-      "krw_price_gross": 414944,
-      "ma20_krw": 430939
+      "current": 324.3,
+      "krw_price": 427949,
+      "krw_price_gross": 429237,
+      "ma20_krw": 429226
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
-      "current": 172.17,
-      "krw_price": 228042,
-      "krw_price_gross": 228728,
-      "ma20_krw": 218677
+      "current": 168.39,
+      "krw_price": 222209,
+      "krw_price_gross": 222878,
+      "ma20_krw": 216830
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
-      "current": 150.49,
-      "krw_price": 199326,
-      "krw_price_gross": 199926,
-      "ma20_krw": 224265
+      "current": 152.55,
+      "krw_price": 201306,
+      "krw_price_gross": 201912,
+      "ma20_krw": 219998
     }
   },
-  "valuation_date": "2026-11-30T14:07",
+  "valuation_date": "2026-12-01T03:45",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1328.5,
+  "fx": 1323.58,
   "asset_history": [
     {
       "date": "2026-07-16",
@@ -1084,13 +1084,20 @@
       "deposit": 0,
       "eval": 0,
       "holdings_backup": []
+    },
+    {
+      "date": "2026-12-01",
+      "total": 0,
+      "deposit": 0,
+      "eval": 0,
+      "holdings_backup": []
     }
   ],
   "goal_pace": {
     "status": "unknown",
     "projected_date": null,
     "months_diff": null,
-    "required_monthly_remaining": 6237006,
+    "required_monthly_remaining": 6250000,
     "daily_rate": null
   },
   "daily_comment_history": [
