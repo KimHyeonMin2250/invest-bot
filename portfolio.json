@@ -64,49 +64,49 @@
       "name": "KODEX 미국휴머노이드로봇",
       "account": "ISA",
       "type": "etf",
-      "current": 13015.0,
-      "krw_price": 13015,
-      "krw_price_gross": 13015,
-      "ma20_krw": 12894
+      "current": 13040.0,
+      "krw_price": 13040,
+      "krw_price_gross": 13040,
+      "ma20_krw": 12895
     },
     "0023A0.KS": {
       "name": "SOL 미국양자컴퓨팅TOP10",
       "account": "ISA",
       "type": "etf",
-      "current": 17350.0,
-      "krw_price": 17350,
-      "krw_price_gross": 17350,
-      "ma20_krw": 16102
+      "current": 17655.0,
+      "krw_price": 17655,
+      "krw_price_gross": 17655,
+      "ma20_krw": 16118
     },
     "AVGO": {
       "name": "Broadcom",
       "account": "general",
       "type": "stock",
-      "current": 340.36,
-      "krw_price": 447683,
-      "krw_price_gross": 449030,
-      "ma20_krw": 429664
+      "current": 343.98,
+      "krw_price": 452605,
+      "krw_price_gross": 453967,
+      "ma20_krw": 431028
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
-      "current": 183.84,
-      "krw_price": 241809,
-      "krw_price_gross": 242536,
-      "ma20_krw": 216826
+      "current": 184.19,
+      "krw_price": 242351,
+      "krw_price_gross": 243080,
+      "ma20_krw": 217722
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
-      "current": 151.72,
-      "krw_price": 199561,
-      "krw_price_gross": 200161,
-      "ma20_krw": 212360
+      "current": 150.68,
+      "krw_price": 198267,
+      "krw_price_gross": 198864,
+      "ma20_krw": 209200
     }
   },
-  "valuation_date": "2026-12-03T02:50",
+  "valuation_date": "2026-12-03T16:43",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -146,15 +146,15 @@
     "dip_note": null
   },
   "last_general": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "actions": [
       {
         "ticker": "AVGO",
         "name": "Broadcom",
         "account": "general",
-        "current": 341.86,
-        "krw_price": 454093,
-        "change": 5.41,
+        "current": 343.98,
+        "krw_price": 453967,
+        "change": 1.07,
         "signal": "",
         "shares": 0.0264,
         "spent": 12000,
@@ -166,11 +166,11 @@
         "ticker": "PLTR",
         "name": "Palantir",
         "account": "general",
-        "current": 180.55,
-        "krw_price": 239825,
-        "change": 7.22,
+        "current": 184.19,
+        "krw_price": 243080,
+        "change": 0.19,
         "signal": "",
-        "shares": 0.0375,
+        "shares": 0.037,
         "spent": 9000,
         "carry": 0,
         "available": 9000,
@@ -180,11 +180,11 @@
         "ticker": "NVDA",
         "name": "Nvidia",
         "account": "general",
-        "current": 156.67,
-        "krw_price": 208105,
-        "change": 2.7,
+        "current": 150.68,
+        "krw_price": 198864,
+        "change": -0.68,
         "signal": "",
-        "shares": 0.0432,
+        "shares": 0.0453,
         "spent": 9000,
         "carry": 0,
         "available": 9000,
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1319.28,
+  "fx": 1319.73,
   "asset_history": [
     {
       "date": "2026-07-16",
