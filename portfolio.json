@@ -45,8 +45,8 @@
   "transactions": [],
   "monthly_deposits": [],
   "carryover": {
-    "0038A0.KS": 1760.0,
-    "0023A0.KS": 6900.0,
+    "0038A0.KS": 5390.0,
+    "0023A0.KS": 260.0,
     "AVGO": 0,
     "PLTR": 0,
     "NVDA": 0
@@ -64,81 +64,81 @@
       "name": "KODEX 미국휴머노이드로봇",
       "account": "ISA",
       "type": "etf",
-      "current": 13040.0,
-      "krw_price": 13040,
-      "krw_price_gross": 13040,
-      "ma20_krw": 12895
+      "current": 12790.0,
+      "krw_price": 12790,
+      "krw_price_gross": 12790,
+      "ma20_krw": 12886
     },
     "0023A0.KS": {
       "name": "SOL 미국양자컴퓨팅TOP10",
       "account": "ISA",
       "type": "etf",
-      "current": 17655.0,
-      "krw_price": 17655,
-      "krw_price_gross": 17655,
-      "ma20_krw": 16118
+      "current": 18640.0,
+      "krw_price": 18640,
+      "krw_price_gross": 18640,
+      "ma20_krw": 16239
     },
     "AVGO": {
       "name": "Broadcom",
       "account": "general",
       "type": "stock",
-      "current": 339.89,
-      "krw_price": 447322,
-      "krw_price_gross": 448668,
-      "ma20_krw": 430860
+      "current": 344.08,
+      "krw_price": 451698,
+      "krw_price_gross": 453057,
+      "ma20_krw": 430051
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
-      "current": 183.1,
-      "krw_price": 240974,
-      "krw_price_gross": 241699,
-      "ma20_krw": 217701
+      "current": 181.77,
+      "krw_price": 238622,
+      "krw_price_gross": 239340,
+      "ma20_krw": 217066
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
-      "current": 150.02,
-      "krw_price": 197445,
-      "krw_price_gross": 198039,
-      "ma20_krw": 209206
+      "current": 150.57,
+      "krw_price": 197664,
+      "krw_price_gross": 198259,
+      "ma20_krw": 208715
     }
   },
-  "valuation_date": "2026-12-03T18:55",
+  "valuation_date": "2026-12-04T04:39",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
   "last_isa": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "actions": [
       {
         "ticker": "0038A0.KS",
         "name": "KODEX 미국휴머노이드로봇",
         "account": "ISA",
-        "current": 13015.0,
-        "krw_price": 13015,
-        "change": -0.61,
-        "signal": "",
-        "shares": 2,
-        "spent": 26030,
-        "carry": 1760,
-        "available": 27790,
+        "current": 12790.0,
+        "krw_price": 12790,
+        "change": -1.92,
+        "signal": "🟡 소폭 하락",
+        "shares": 3,
+        "spent": 38370,
+        "carry": 5390,
+        "available": 43760,
         "skipped_added": 0
       },
       {
         "ticker": "0023A0.KS",
         "name": "SOL 미국양자컴퓨팅TOP10",
         "account": "ISA",
-        "current": 17350.0,
-        "krw_price": 17350,
-        "change": 5.54,
+        "current": 18640.0,
+        "krw_price": 18640,
+        "change": 5.58,
         "signal": "",
         "shares": 1,
-        "spent": 17350,
-        "carry": 6900,
-        "available": 24250,
+        "spent": 18640,
+        "carry": 260,
+        "available": 18900,
         "skipped_added": 0
       }
     ],
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1320.04,
+  "fx": 1316.72,
   "asset_history": [
     {
       "date": "2026-07-16",
@@ -1105,13 +1105,20 @@
       "deposit": 0,
       "eval": 0,
       "holdings_backup": []
+    },
+    {
+      "date": "2026-12-04",
+      "total": 0,
+      "deposit": 0,
+      "eval": 0,
+      "holdings_backup": []
     }
   ],
   "goal_pace": {
     "status": "unknown",
     "projected_date": null,
     "months_diff": null,
-    "required_monthly_remaining": 6276151,
+    "required_monthly_remaining": 6289308,
     "daily_rate": null
   },
   "daily_comment_history": [
