@@ -64,10 +64,10 @@
       "name": "KODEX 미국휴머노이드로봇",
       "account": "ISA",
       "type": "etf",
-      "current": 11585.0,
-      "krw_price": 11585,
-      "krw_price_gross": 11585,
-      "ma20_krw": 12562
+      "current": 11890.0,
+      "krw_price": 11890,
+      "krw_price_gross": 11890,
+      "ma20_krw": 12504
     },
     "0023A0.KS": {
       "name": "SOL 미국양자컴퓨팅TOP10",
@@ -76,37 +76,37 @@
       "current": 17420.0,
       "krw_price": 17420,
       "krw_price_gross": 17420,
-      "ma20_krw": 16247
+      "ma20_krw": 16304
     },
     "AVGO": {
       "name": "Broadcom",
       "account": "general",
       "type": "stock",
       "current": 350.8,
-      "krw_price": 462961,
-      "krw_price_gross": 464354,
-      "ma20_krw": 431210
+      "krw_price": 461625,
+      "krw_price_gross": 463014,
+      "ma20_krw": 429965
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
       "current": 179.83,
-      "krw_price": 237327,
-      "krw_price_gross": 238041,
-      "ma20_krw": 224264
+      "krw_price": 236642,
+      "krw_price_gross": 237354,
+      "ma20_krw": 223617
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
       "current": 127.53,
-      "krw_price": 168305,
-      "krw_price_gross": 168811,
-      "ma20_krw": 192099
+      "krw_price": 167819,
+      "krw_price_gross": 168324,
+      "ma20_krw": 191545
     }
   },
-  "valuation_date": "2026-12-12T07:08",
+  "valuation_date": "2026-12-14T02:16",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1323.7,
+  "fx": 1319.88,
   "asset_history": [
     {
       "date": "2026-07-16",
@@ -1168,13 +1168,20 @@
       "deposit": 0,
       "eval": 0,
       "holdings_backup": []
+    },
+    {
+      "date": "2026-12-14",
+      "total": 0,
+      "deposit": 0,
+      "eval": 0,
+      "holdings_backup": []
     }
   ],
   "goal_pace": {
     "status": "unknown",
     "projected_date": null,
     "months_diff": null,
-    "required_monthly_remaining": 6396588,
+    "required_monthly_remaining": 6423983,
     "daily_rate": null
   },
   "daily_comment_history": [
@@ -1781,7 +1788,7 @@
   ],
   "rebalance_suggestions": [],
   "weekly_review": {
-    "date": "2026-12-06",
+    "date": "2026-12-14",
     "text": null
   },
   "weekly_review_history": [
