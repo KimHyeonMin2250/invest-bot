@@ -45,8 +45,8 @@
   "transactions": [],
   "monthly_deposits": [],
   "carryover": {
-    "0038A0.KS": 10925.0,
-    "0023A0.KS": 1395.0,
+    "0038A0.KS": 4835.0,
+    "0023A0.KS": 13395.0,
     "AVGO": 0,
     "PLTR": 0,
     "NVDA": 0
@@ -64,54 +64,81 @@
       "name": "KODEX 미국휴머노이드로봇",
       "account": "ISA",
       "type": "etf",
-      "current": 12050.0,
-      "krw_price": 12050,
-      "krw_price_gross": 12050,
+      "current": 12045.0,
+      "krw_price": 12045,
+      "krw_price_gross": 12045,
       "ma20_krw": 12432
     },
     "0023A0.KS": {
       "name": "SOL 미국양자컴퓨팅TOP10",
       "account": "ISA",
       "type": "etf",
-      "current": 18035.0,
-      "krw_price": 18035,
-      "krw_price_gross": 18035,
-      "ma20_krw": 16516
+      "current": 18005.0,
+      "krw_price": 18005,
+      "krw_price_gross": 18005,
+      "ma20_krw": 16514
+    },
+    "AVGO": {
+      "name": "Broadcom",
+      "account": "general",
+      "type": "stock",
+      "current": 363.26,
+      "krw_price": 490328,
+      "krw_price_gross": 491803,
+      "ma20_krw": 443688
+    },
+    "PLTR": {
+      "name": "Palantir",
+      "account": "general",
+      "type": "stock",
+      "current": 180.64,
+      "krw_price": 243828,
+      "krw_price_gross": 244561,
+      "ma20_krw": 232718
+    },
+    "NVDA": {
+      "name": "Nvidia",
+      "account": "general",
+      "type": "stock",
+      "current": 123.26,
+      "krw_price": 166383,
+      "krw_price_gross": 166884,
+      "ma20_krw": 189215
     }
   },
-  "valuation_date": "2026-12-16T06:27",
+  "valuation_date": "2026-12-16T14:41",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
   "last_isa": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "actions": [
       {
         "ticker": "0038A0.KS",
         "name": "KODEX 미국휴머노이드로봇",
         "account": "ISA",
-        "current": 12115.0,
-        "krw_price": 12115,
-        "change": 1.64,
+        "current": 12045.0,
+        "krw_price": 12045,
+        "change": -0.58,
         "signal": "",
-        "shares": 1,
-        "spent": 12115,
-        "carry": 10925,
-        "available": 23040,
+        "shares": 2,
+        "spent": 24090,
+        "carry": 4835,
+        "available": 28925,
         "skipped_added": 0
       },
       {
         "ticker": "0023A0.KS",
         "name": "SOL 미국양자컴퓨팅TOP10",
         "account": "ISA",
-        "current": 17545.0,
-        "krw_price": 17545,
-        "change": 0.69,
+        "current": 18005.0,
+        "krw_price": 18005,
+        "change": 2.62,
         "signal": "",
-        "shares": 1,
-        "spent": 17545,
-        "carry": 1395,
-        "available": 18940,
+        "shares": 0,
+        "spent": 0,
+        "carry": 13395,
+        "available": 13395,
         "skipped_added": 0
       }
     ],
@@ -167,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1348.98,
+  "fx": 1353.86,
   "asset_history": [
     {
       "date": "2026-07-16",
