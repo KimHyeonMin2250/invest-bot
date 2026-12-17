@@ -82,31 +82,31 @@
       "name": "Broadcom",
       "account": "general",
       "type": "stock",
-      "current": 384.21,
-      "krw_price": 513688,
-      "krw_price_gross": 515233,
-      "ma20_krw": 441324
+      "current": 389.05,
+      "krw_price": 519740,
+      "krw_price_gross": 521304,
+      "ma20_krw": 441292
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
-      "current": 193.8,
-      "krw_price": 259110,
-      "krw_price_gross": 259890,
-      "ma20_krw": 233148
+      "current": 194.8,
+      "krw_price": 260237,
+      "krw_price_gross": 261020,
+      "ma20_krw": 233027
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
-      "current": 137.66,
-      "krw_price": 184058,
-      "krw_price_gross": 184612,
-      "ma20_krw": 186549
+      "current": 137.77,
+      "krw_price": 184050,
+      "krw_price_gross": 184604,
+      "ma20_krw": 186406
     }
   },
-  "valuation_date": "2026-12-17T19:10",
+  "valuation_date": "2026-12-17T22:16",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1341.02,
+  "fx": 1339.94,
   "asset_history": [
     {
       "date": "2026-07-16",
