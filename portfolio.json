@@ -64,49 +64,22 @@
       "name": "KODEX 미국휴머노이드로봇",
       "account": "ISA",
       "type": "etf",
-      "current": 12350.0,
-      "krw_price": 12350,
-      "krw_price_gross": 12350,
-      "ma20_krw": 12405
+      "current": 12610.0,
+      "krw_price": 12610,
+      "krw_price_gross": 12610,
+      "ma20_krw": 12423
     },
     "0023A0.KS": {
       "name": "SOL 미국양자컴퓨팅TOP10",
       "account": "ISA",
       "type": "etf",
-      "current": 18150.0,
-      "krw_price": 18150,
-      "krw_price_gross": 18150,
-      "ma20_krw": 16648
-    },
-    "AVGO": {
-      "name": "Broadcom",
-      "account": "general",
-      "type": "stock",
-      "current": 389.05,
-      "krw_price": 519740,
-      "krw_price_gross": 521304,
-      "ma20_krw": 441292
-    },
-    "PLTR": {
-      "name": "Palantir",
-      "account": "general",
-      "type": "stock",
-      "current": 194.8,
-      "krw_price": 260237,
-      "krw_price_gross": 261020,
-      "ma20_krw": 233027
-    },
-    "NVDA": {
-      "name": "Nvidia",
-      "account": "general",
-      "type": "stock",
-      "current": 137.77,
-      "krw_price": 184050,
-      "krw_price_gross": 184604,
-      "ma20_krw": 186406
+      "current": 18710.0,
+      "krw_price": 18710,
+      "krw_price_gross": 18710,
+      "ma20_krw": 16873
     }
   },
-  "valuation_date": "2026-12-17T22:16",
+  "valuation_date": "2026-12-18T01:33",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -194,7 +167,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1339.94,
+  "fx": 1341.76,
   "asset_history": [
     {
       "date": "2026-07-16",
@@ -1196,13 +1169,20 @@
       "deposit": 0,
       "eval": 0,
       "holdings_backup": []
+    },
+    {
+      "date": "2026-12-18",
+      "total": 0,
+      "deposit": 0,
+      "eval": 0,
+      "holdings_backup": []
     }
   ],
   "goal_pace": {
     "status": "unknown",
     "projected_date": null,
     "months_diff": null,
-    "required_monthly_remaining": 6465517,
+    "required_monthly_remaining": 6479482,
     "daily_rate": null
   },
   "daily_comment_history": [
