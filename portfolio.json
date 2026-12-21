@@ -83,30 +83,30 @@
       "account": "general",
       "type": "stock",
       "current": 391.05,
-      "krw_price": 519881,
-      "krw_price_gross": 521446,
-      "ma20_krw": 442106
+      "krw_price": 519823,
+      "krw_price_gross": 521387,
+      "ma20_krw": 442056
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
       "current": 204.26,
-      "krw_price": 271553,
-      "krw_price_gross": 272370,
-      "ma20_krw": 235261
+      "krw_price": 271523,
+      "krw_price_gross": 272340,
+      "ma20_krw": 235234
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
       "current": 141.22,
-      "krw_price": 187745,
-      "krw_price_gross": 188310,
-      "ma20_krw": 185202
+      "krw_price": 187724,
+      "krw_price_gross": 188289,
+      "ma20_krw": 185181
     }
   },
-  "valuation_date": "2026-12-21T10:58",
+  "valuation_date": "2026-12-21T13:14",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1333.45,
+  "fx": 1333.3,
   "asset_history": [
     {
       "date": "2026-07-16",
