@@ -67,7 +67,7 @@
       "current": 12770.0,
       "krw_price": 12770,
       "krw_price_gross": 12770,
-      "ma20_krw": 12500
+      "ma20_krw": 12503
     },
     "0023A0.KS": {
       "name": "SOL 미국양자컴퓨팅TOP10",
@@ -76,37 +76,37 @@
       "current": 19315.0,
       "krw_price": 19315,
       "krw_price_gross": 19315,
-      "ma20_krw": 17748
+      "ma20_krw": 17899
     },
     "AVGO": {
       "name": "Broadcom",
       "account": "general",
       "type": "stock",
-      "current": 397.02,
-      "krw_price": 529690,
-      "krw_price_gross": 531284,
-      "ma20_krw": 457701
+      "current": 399.65,
+      "krw_price": 531701,
+      "krw_price_gross": 533301,
+      "ma20_krw": 456599
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
-      "current": 207.52,
-      "krw_price": 276866,
-      "krw_price_gross": 277699,
-      "ma20_krw": 245048
+      "current": 207.83,
+      "krw_price": 276501,
+      "krw_price_gross": 277333,
+      "ma20_krw": 244381
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
-      "current": 139.74,
-      "krw_price": 186439,
-      "krw_price_gross": 187000,
-      "ma20_krw": 184120
+      "current": 140.81,
+      "krw_price": 187336,
+      "krw_price_gross": 187900,
+      "ma20_krw": 183678
     }
   },
-  "valuation_date": "2026-12-23T20:01",
+  "valuation_date": "2026-12-24T00:10",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1338.18,
+  "fx": 1334.42,
   "asset_history": [
     {
       "date": "2026-07-16",
@@ -1238,13 +1238,20 @@
       "deposit": 0,
       "eval": 0,
       "holdings_backup": []
+    },
+    {
+      "date": "2026-12-24",
+      "total": 0,
+      "deposit": 0,
+      "eval": 0,
+      "holdings_backup": []
     }
   ],
   "goal_pace": {
     "status": "unknown",
     "projected_date": null,
     "months_diff": null,
-    "required_monthly_remaining": 6550218,
+    "required_monthly_remaining": 6564551,
     "daily_rate": null
   },
   "daily_comment_history": [
