@@ -83,30 +83,30 @@
       "account": "general",
       "type": "stock",
       "current": 398.38,
-      "krw_price": 529614,
-      "krw_price_gross": 531208,
-      "ma20_krw": 465817
+      "krw_price": 529499,
+      "krw_price_gross": 531092,
+      "ma20_krw": 465715
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
       "current": 208.16,
-      "krw_price": 276732,
-      "krw_price_gross": 277565,
-      "ma20_krw": 248627
+      "krw_price": 276672,
+      "krw_price_gross": 277504,
+      "ma20_krw": 248573
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
       "current": 141.83,
-      "krw_price": 188552,
-      "krw_price_gross": 189119,
-      "ma20_krw": 182851
+      "krw_price": 188511,
+      "krw_price_gross": 189078,
+      "ma20_krw": 182812
     }
   },
-  "valuation_date": "2026-12-24T20:01",
+  "valuation_date": "2026-12-24T20:04",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -146,15 +146,15 @@
     "dip_note": null
   },
   "last_general": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "actions": [
       {
         "ticker": "AVGO",
         "name": "Broadcom",
         "account": "general",
-        "current": 397.02,
-        "krw_price": 531284,
-        "change": -0.69,
+        "current": 398.38,
+        "krw_price": 531092,
+        "change": -0.32,
         "signal": "",
         "shares": 0.0226,
         "spent": 12000,
@@ -166,9 +166,9 @@
         "ticker": "PLTR",
         "name": "Palantir",
         "account": "general",
-        "current": 207.52,
-        "krw_price": 277699,
-        "change": 0.23,
+        "current": 208.16,
+        "krw_price": 277504,
+        "change": 0.16,
         "signal": "",
         "shares": 0.0324,
         "spent": 9000,
@@ -180,11 +180,11 @@
         "ticker": "NVDA",
         "name": "Nvidia",
         "account": "general",
-        "current": 139.74,
-        "krw_price": 187000,
-        "change": -1.2,
+        "current": 141.83,
+        "krw_price": 189078,
+        "change": 0.72,
         "signal": "",
-        "shares": 0.0481,
+        "shares": 0.0476,
         "spent": 9000,
         "carry": 0,
         "available": 9000,
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1333.42,
+  "fx": 1333.13,
   "asset_history": [
     {
       "date": "2026-07-16",
