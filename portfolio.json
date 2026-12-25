@@ -45,8 +45,8 @@
   "transactions": [],
   "monthly_deposits": [],
   "carryover": {
-    "0038A0.KS": 9100.0,
-    "0023A0.KS": 6665.0,
+    "0038A0.KS": 1190.0,
+    "0023A0.KS": 18665.0,
     "AVGO": 0,
     "PLTR": 0,
     "NVDA": 0
@@ -83,35 +83,35 @@
       "account": "general",
       "type": "stock",
       "current": 398.38,
-      "krw_price": 529475,
-      "krw_price_gross": 531068,
-      "ma20_krw": 465694
+      "krw_price": 529765,
+      "krw_price_gross": 531359,
+      "ma20_krw": 465949
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
       "current": 208.16,
-      "krw_price": 276659,
-      "krw_price_gross": 277492,
-      "ma20_krw": 248561
+      "krw_price": 276811,
+      "krw_price_gross": 277644,
+      "ma20_krw": 248698
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
       "current": 141.83,
-      "krw_price": 188502,
-      "krw_price_gross": 189069,
-      "ma20_krw": 182803
+      "krw_price": 188605,
+      "krw_price_gross": 189173,
+      "ma20_krw": 182904
     }
   },
-  "valuation_date": "2026-12-25T05:46",
+  "valuation_date": "2026-12-25T10:54",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
   "last_isa": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "actions": [
       {
         "ticker": "0038A0.KS",
@@ -121,10 +121,10 @@
         "krw_price": 12955,
         "change": 1.45,
         "signal": "",
-        "shares": 1,
-        "spent": 12955,
-        "carry": 9100,
-        "available": 22055,
+        "shares": 2,
+        "spent": 25910,
+        "carry": 1190,
+        "available": 27100,
         "skipped_added": 0
       },
       {
@@ -135,10 +135,10 @@
         "krw_price": 19270,
         "change": -0.23,
         "signal": "",
-        "shares": 1,
-        "spent": 19270,
-        "carry": 6665,
-        "available": 25935,
+        "shares": 0,
+        "spent": 0,
+        "carry": 18665,
+        "available": 18665,
         "skipped_added": 0
       }
     ],
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1333.07,
+  "fx": 1333.8,
   "asset_history": [
     {
       "date": "2026-07-16",
