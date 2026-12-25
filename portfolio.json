@@ -83,30 +83,30 @@
       "account": "general",
       "type": "stock",
       "current": 398.38,
-      "krw_price": 531898,
-      "krw_price_gross": 533499,
-      "ma20_krw": 467825
+      "krw_price": 529443,
+      "krw_price_gross": 531037,
+      "ma20_krw": 465667
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
       "current": 208.16,
-      "krw_price": 277925,
-      "krw_price_gross": 278762,
-      "ma20_krw": 249699
+      "krw_price": 276643,
+      "krw_price_gross": 277475,
+      "ma20_krw": 248547
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
       "current": 141.83,
-      "krw_price": 189365,
-      "krw_price_gross": 189934,
-      "ma20_krw": 183640
+      "krw_price": 188491,
+      "krw_price_gross": 189058,
+      "ma20_krw": 182793
     }
   },
-  "valuation_date": "2026-12-25T19:15",
+  "valuation_date": "2026-12-25T19:58",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -146,14 +146,14 @@
     "dip_note": null
   },
   "last_general": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "actions": [
       {
         "ticker": "AVGO",
         "name": "Broadcom",
         "account": "general",
         "current": 398.38,
-        "krw_price": 531092,
+        "krw_price": 531037,
         "change": -0.32,
         "signal": "",
         "shares": 0.0226,
@@ -167,7 +167,7 @@
         "name": "Palantir",
         "account": "general",
         "current": 208.16,
-        "krw_price": 277504,
+        "krw_price": 277475,
         "change": 0.16,
         "signal": "",
         "shares": 0.0324,
@@ -181,7 +181,7 @@
         "name": "Nvidia",
         "account": "general",
         "current": 141.83,
-        "krw_price": 189078,
+        "krw_price": 189058,
         "change": 0.72,
         "signal": "",
         "shares": 0.0476,
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1339.17,
+  "fx": 1332.99,
   "asset_history": [
     {
       "date": "2026-07-16",
