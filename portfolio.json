@@ -106,7 +106,7 @@
       "ma20_krw": 182764
     }
   },
-  "valuation_date": "2026-12-25T23:28",
+  "valuation_date": "2026-12-27T17:13",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -1252,13 +1252,20 @@
       "deposit": 0,
       "eval": 0,
       "holdings_backup": []
+    },
+    {
+      "date": "2026-12-27",
+      "total": 0,
+      "deposit": 0,
+      "eval": 0,
+      "holdings_backup": []
     }
   ],
   "goal_pace": {
     "status": "unknown",
     "projected_date": null,
     "months_diff": null,
-    "required_monthly_remaining": 6578947,
+    "required_monthly_remaining": 6607930,
     "daily_rate": null
   },
   "daily_comment_history": [
@@ -1865,7 +1872,7 @@
   ],
   "rebalance_suggestions": [],
   "weekly_review": {
-    "date": "2026-12-20",
+    "date": "2026-12-27",
     "text": null
   },
   "weekly_review_history": [
