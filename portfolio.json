@@ -82,31 +82,31 @@
       "name": "Broadcom",
       "account": "general",
       "type": "stock",
-      "current": 396.53,
-      "krw_price": 528914,
-      "krw_price_gross": 530506,
-      "ma20_krw": 473025
+      "current": 404.12,
+      "krw_price": 539086,
+      "krw_price_gross": 540709,
+      "ma20_krw": 473573
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
-      "current": 205.59,
-      "krw_price": 274231,
-      "krw_price_gross": 275056,
-      "ma20_krw": 251686
+      "current": 206.82,
+      "krw_price": 275893,
+      "krw_price_gross": 276723,
+      "ma20_krw": 251790
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
-      "current": 139.96,
-      "krw_price": 186682,
-      "krw_price_gross": 187244,
-      "ma20_krw": 182775
+      "current": 141.85,
+      "krw_price": 189225,
+      "krw_price_gross": 189794,
+      "ma20_krw": 182918
     }
   },
-  "valuation_date": "2026-12-28T16:18",
+  "valuation_date": "2026-12-28T23:53",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -146,17 +146,17 @@
     "dip_note": null
   },
   "last_general": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "actions": [
       {
         "ticker": "AVGO",
         "name": "Broadcom",
         "account": "general",
-        "current": 398.38,
-        "krw_price": 531037,
-        "change": -0.32,
+        "current": 404.12,
+        "krw_price": 540709,
+        "change": 1.44,
         "signal": "",
-        "shares": 0.0226,
+        "shares": 0.0222,
         "spent": 12000,
         "carry": 0,
         "available": 12000,
@@ -166,11 +166,11 @@
         "ticker": "PLTR",
         "name": "Palantir",
         "account": "general",
-        "current": 208.16,
-        "krw_price": 277475,
-        "change": 0.16,
+        "current": 206.82,
+        "krw_price": 276723,
+        "change": -0.64,
         "signal": "",
-        "shares": 0.0324,
+        "shares": 0.0325,
         "spent": 9000,
         "carry": 0,
         "available": 9000,
@@ -180,11 +180,11 @@
         "ticker": "NVDA",
         "name": "Nvidia",
         "account": "general",
-        "current": 141.83,
-        "krw_price": 189058,
-        "change": 0.72,
+        "current": 141.85,
+        "krw_price": 189794,
+        "change": 0.01,
         "signal": "",
-        "shares": 0.0476,
+        "shares": 0.0474,
         "spent": 9000,
         "carry": 0,
         "available": 9000,
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1337.87,
+  "fx": 1337.99,
   "asset_history": [
     {
       "date": "2026-07-16",
