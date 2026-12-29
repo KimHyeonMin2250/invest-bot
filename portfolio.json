@@ -45,8 +45,8 @@
   "transactions": [],
   "monthly_deposits": [],
   "carryover": {
-    "0038A0.KS": 4745.0,
-    "0023A0.KS": 6355.0,
+    "0038A0.KS": 9840.0,
+    "0023A0.KS": 18355.0,
     "AVGO": 0,
     "PLTR": 0,
     "NVDA": 0
@@ -83,62 +83,62 @@
       "account": "general",
       "type": "stock",
       "current": 404.12,
-      "krw_price": 535823,
-      "krw_price_gross": 537435,
-      "ma20_krw": 470706
+      "krw_price": 536117,
+      "krw_price_gross": 537730,
+      "ma20_krw": 470965
     },
     "PLTR": {
       "name": "Palantir",
       "account": "general",
       "type": "stock",
       "current": 206.82,
-      "krw_price": 274223,
-      "krw_price_gross": 275048,
-      "ma20_krw": 250266
+      "krw_price": 274373,
+      "krw_price_gross": 275199,
+      "ma20_krw": 250403
     },
     "NVDA": {
       "name": "Nvidia",
       "account": "general",
       "type": "stock",
       "current": 141.85,
-      "krw_price": 188079,
-      "krw_price_gross": 188645,
-      "ma20_krw": 181811
+      "krw_price": 188182,
+      "krw_price_gross": 188748,
+      "ma20_krw": 181910
     }
   },
-  "valuation_date": "2026-12-29T07:44",
+  "valuation_date": "2026-12-29T11:26",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
   "last_isa": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "actions": [
       {
         "ticker": "0038A0.KS",
         "name": "KODEX 미국휴머노이드로봇",
         "account": "ISA",
-        "current": 12815.0,
-        "krw_price": 12815,
-        "change": -1.08,
-        "signal": "🟡 소폭 하락",
-        "shares": 3,
-        "spent": 38445,
-        "carry": 4745,
-        "available": 43190,
+        "current": 12905.0,
+        "krw_price": 12905,
+        "change": 0.7,
+        "signal": "",
+        "shares": 1,
+        "spent": 12905,
+        "carry": 9840,
+        "available": 22745,
         "skipped_added": 0
       },
       {
         "ticker": "0023A0.KS",
         "name": "SOL 미국양자컴퓨팅TOP10",
         "account": "ISA",
-        "current": 18770.0,
-        "krw_price": 18770,
-        "change": -2.59,
-        "signal": "🟠 급락 (-2%대)",
-        "shares": 3,
-        "spent": 56310,
-        "carry": 6355,
-        "available": 62665,
+        "current": 19000.0,
+        "krw_price": 19000,
+        "change": 1.23,
+        "signal": "",
+        "shares": 0,
+        "spent": 0,
+        "carry": 18355,
+        "available": 18355,
         "skipped_added": 0
       }
     ],
@@ -194,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1329.89,
+  "fx": 1330.62,
   "asset_history": [
     {
       "date": "2026-07-16",
