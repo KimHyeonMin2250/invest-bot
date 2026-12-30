@@ -64,22 +64,49 @@
       "name": "KODEX 미국휴머노이드로봇",
       "account": "ISA",
       "type": "etf",
-      "current": 12760.0,
-      "krw_price": 12760,
-      "krw_price_gross": 12760,
-      "ma20_krw": 12525
+      "current": 12810.0,
+      "krw_price": 12810,
+      "krw_price_gross": 12810,
+      "ma20_krw": 12528
     },
     "0023A0.KS": {
       "name": "SOL 미국양자컴퓨팅TOP10",
       "account": "ISA",
       "type": "etf",
-      "current": 18775.0,
-      "krw_price": 18775,
-      "krw_price_gross": 18775,
-      "ma20_krw": 18438
+      "current": 18965.0,
+      "krw_price": 18965,
+      "krw_price_gross": 18965,
+      "ma20_krw": 18447
+    },
+    "AVGO": {
+      "name": "Broadcom",
+      "account": "general",
+      "type": "stock",
+      "current": 397.98,
+      "krw_price": 527356,
+      "krw_price_gross": 528943,
+      "ma20_krw": 475337
+    },
+    "PLTR": {
+      "name": "Palantir",
+      "account": "general",
+      "type": "stock",
+      "current": 208.53,
+      "krw_price": 276320,
+      "krw_price_gross": 277151,
+      "ma20_krw": 252771
+    },
+    "NVDA": {
+      "name": "Nvidia",
+      "account": "general",
+      "type": "stock",
+      "current": 140.11,
+      "krw_price": 185657,
+      "krw_price_gross": 186216,
+      "ma20_krw": 180890
     }
   },
-  "valuation_date": "2026-12-30T01:41",
+  "valuation_date": "2026-12-30T08:42",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
@@ -167,7 +194,7 @@
     "ai_comment": null,
     "dip_note": null
   },
-  "fx": 1336.55,
+  "fx": 1329.07,
   "asset_history": [
     {
       "date": "2026-07-16",
