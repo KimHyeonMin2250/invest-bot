@@ -45,8 +45,8 @@
   "transactions": [],
   "monthly_deposits": [],
   "carryover": {
-    "0038A0.KS": 7410.0,
-    "0023A0.KS": 4425.0,
+    "0038A0.KS": 12600.0,
+    "0023A0.KS": 16425.0,
     "AVGO": 0,
     "PLTR": 0,
     "NVDA": 0
@@ -106,12 +106,12 @@
       "ma20_krw": 178159
     }
   },
-  "valuation_date": "2027-01-01T08:53",
+  "valuation_date": "2027-01-01T11:36",
   "sell_signals": [],
   "sell_note": null,
   "action_log": [],
   "last_isa": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "actions": [
       {
         "ticker": "0038A0.KS",
@@ -123,8 +123,8 @@
         "signal": "",
         "shares": 1,
         "spent": 12810,
-        "carry": 7410,
-        "available": 20220,
+        "carry": 12600,
+        "available": 25410,
         "skipped_added": 0
       },
       {
@@ -135,10 +135,10 @@
         "krw_price": 18965,
         "change": -0.18,
         "signal": "",
-        "shares": 1,
-        "spent": 18965,
-        "carry": 4425,
-        "available": 23390,
+        "shares": 0,
+        "spent": 0,
+        "carry": 16425,
+        "available": 16425,
         "skipped_added": 0
       }
     ],
